@@ -1,0 +1,12 @@
+# Static-link the MSVC CRT into the Windows binaries.
+#
+# Without this flag the Windows builds import vcruntime140.dll and need the
+# Visual C++ redistributable on the host, which breaks the standalone promise.
+# The consumer bundle pins these builds and asserts the import table, so a lost
+# flag fails the build instead of the first run on a machine without the
+# redistributable.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[target.aarch64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

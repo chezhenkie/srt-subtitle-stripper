@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file. The format follows Keep a Changelog and the project uses semantic versioning.
 
+## [1.6.6]
+
+### Fixed
+
+- The Windows builds are statically linked against the MSVC CRT and no longer require the Visual C++ redistributable. CI asserts the PE import table of both Windows builds and proves the check with a deliberately dynamic-CRT control build.
+
 ## [1.6.5]
 
 ### Fixed
