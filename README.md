@@ -91,7 +91,7 @@ Note: cmd and PowerShell only wait for console-subsystem programs. Callers that 
 
 ## Install
 
-Prebuilt binaries are attached to every release; the same commands are in the release text. Replace `latest` with a release tag to pin a version.
+Prebuilt binaries are attached to every release; the same commands are in the release text. Replace `latest` with a tag such as `v1.2.0` to pin a version.
 
 Each release ships `SHA256SUMS`. Verify a download with `sha256sum -c SHA256SUMS --ignore-missing`; on Windows compare `certutil -hashfile <file> SHA256` with the matching entry.
 

@@ -34,5 +34,5 @@ Requirements for srtstripper, a standalone Rust CLI that strips non-alphabetic l
 
 ## References
 
-- `README.md`: usage and install instructions.
+- `README.md`: usage, install instructions and known presentation deviations.
 - `CHANGELOG.md`: release history.

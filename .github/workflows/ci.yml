@@ -254,4 +254,4 @@ jobs:
 
             The Windows setup executables install per-user (default `%LOCALAPPDATA%\Programs\srtstripper`, the folder can be changed in the wizard), register an uninstaller in Settings > Apps, and have no license page; silent install with `/VERYSILENT`, add `/TASKS=` to skip the PATH entry.
 
-            Full usage and requirements are in the README. Changelog: https://github.com/chezhenkie/srt-subtitle-stripper/blob/main/CHANGELOG.md
+            Full usage, requirements and known presentation deviations are in the README. Changelog: https://github.com/chezhenkie/srt-subtitle-stripper/blob/main/CHANGELOG.md
